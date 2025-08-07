@@ -1,0 +1,11 @@
+{
+  "id": "nyaa",
+  "name": "Nyaa.si",
+  "version": "1.0.2",
+  "description": "Nyaa.si dummy search extension for Hayase",
+  "authors": ["chatgpt-user"],
+  "tags": ["torrent", "anime", "nyaa"],
+  "entry": "nyaa.js",
+  "icon": "https://nyaa.si/static/favicon.png",
+  "type": "search"
+}
